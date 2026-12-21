@@ -3,6 +3,7 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/automationtest.iml" filepath="$PROJECT_DIR$/automationtest.iml" />
+      <module fileurl="file://$PROJECT_DIR$/java-bt/java-bt.iml" filepath="$PROJECT_DIR$/java-bt/java-bt.iml" />
     </modules>
   </component>
 </project>
